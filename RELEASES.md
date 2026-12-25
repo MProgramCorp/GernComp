@@ -1,7 +1,62 @@
 # Releases
 
-## [Versão 3.2.0](https://github.com/MProgramCorp/GernComp/releases/tag/v3.2.0)
+## [Versão 3.3.0](https://github.com/MProgramCorp/GernComp/releases/tag/v3.3.0)
 *Versão mais recente do GernComp*
+
+### Novos Módulos e Recursos
+
+- **Desinstalador Profundo + Debloat Windows 11 (WinRT)**:
+  - Listagem e desinstalação de programas Win32 (`HKLM x64`, `HKLM x86` e `HKCU`) com filtro, opção silenciosa e varredura automática de sobras em `%AppData%`, `%LocalAppData%`, `%ProgramData%` e Registro.
+  - Gerenciamento e remoção nativa de pacotes UWP/MSIX via **C++/WinRT `PackageManager`** (sem PowerShell), com lista curada de bloatwares e dupla validação contra remoção de pacotes críticos do sistema.
+  - Criação automática de **Ponto de Restauração nativo** (`SRSetRestorePointW`) antes de desinstalações e debloat.
+- **Suíte de Rede Avançada**:
+  - **Monitor de Conexões Ativas & Firewall**: Tabela em tempo real de conexões TCP/UDP (IPv4 e IPv6), com ações de 1 clique para encerrar processo ou bloquear/desbloquear no Windows Firewall.
+  - **DNS Benchmark + Troca em 1 Clique**: Teste paralelo de Cloudflare, Google, Quad9, AdGuard e ISP, ordenação pelo mais rápido, aplicação direta na interface ativa e restauração para DHCP.
+  - **Ping, Perda, Jitter & Traceroute Visual**: Alvos configuráveis (presets ou domínio customizado), cálculo de jitter, gráfico de latência em tempo real e traceroute nativo (TTL 1–30).
+- **Painel de Privacidade, CompactOS & Snapshots Reversíveis**:
+  - Ajustes seguros do Windows 10/11 (telemetria, Copilot, Delivery Optimization P2P, ID de publicidade, sugestões Bing, Widgets e serviços opcionais) com criação automática de snapshot em `%LocalAppData%\GernComp\snapshots\` e **Rollback em 1 clique**.
+  - **CompactOS nativo**: Consulta, ativação e desativação com acompanhamento do espaço livre em `C:\`.
+
+### Correções e Estabilidade
+
+- **Ações de rede assíncronas**: Aplicação de DNS/DHCP e criação/remoção de regras no Windows Firewall agora rodam em segundo plano.
+- **Sincronização do Windows Firewall**: Estado de bloqueio no Monitor de Conexões agora é sincronizado com as regras existentes ao abrir o módulo.
+- **Thread-safety aprimorado**: Corrigidas condições de corrida no Desinstalador (Win32/UWP) e no painel CompactOS.
+
+## Funcionalidades:
+
+- **Esvaziar a Lixeira**: Libere espaço removendo permanentemente os itens da lixeira.
+- **Limpar Temp (Windows)**: Remova arquivos temporários do Windows.
+- **Limpar Temp (Local)**: Limpe arquivos temporários da pasta local.
+- **Limpar Prefetch (Windows)**: Exclua os arquivos de prefetch do Windows.
+- **Escanear Disco**: Realize varreduras em busca de erros ou problemas em um disco selecionado.
+- **Otimizar Disco (TRIM / Defrag)**: Envie comandos TRIM para preservar SSDs ou desfragmente discos rígidos magnéticos (HDDs).
+- **Fazer Backup**: Crie uma cópia de segurança das suas pastas mais importantes para evitar a perda de dados.
+- **Criar Pasta**: Adicione novas pastas onde desejar para uma organização personalizada.
+- **Desinstalador Profundo (Win32)**: Remova programas instalados com varredura de sobras em pastas e Registro.
+- **Debloat UWP / MSIX (WinRT)**: Gerencie e remova aplicativos nativos da loja com proteção contra pacotes críticos.
+- **Privacidade & Serviços**: Aplique ajustes seguros no Windows 10/11 com snapshots automáticos e rollback em 1 clique.
+- **CompactOS Nativo**: Comprima binários do sistema (`C:\Windows`) para liberar espaço sem perda de dados.
+- **Abrir CMD**: Abra uma janela de comando para executar comandos ou scripts como Administrador.
+- **Abrir Limpeza de Disco**: Abra o programa Limpeza de Disco do próprio Windows para executar uma limpeza.
+- **Abrir MRT**: Abra o programa MRT do próprio Windows para executar uma remoção de software malicioso.
+- **Abrir Serviços**: Abra o programa Serviços do próprio Windows para modificar os serviços do seu computador.
+- **Redefinir Winsock**: Redefinição do Winsock, ajudando com problemas gerais de rede.
+- **Limpar Cache DNS**: Limpeza do cache DNS, resolvendo problemas de conectividade.
+- **Renovar Endereço IP**: Libere e renove concessões DHCP para resolver conflitos de IP e quedas de conexão.
+- **Ping, Jitter & Traceroute**: Meça a latência, perda de pacotes, jitter e rota visual em tempo real via ICMP.
+- **Monitor de Conexões & Firewall**: Inspecione conexões TCP/UDP por processo e encerre ou bloqueie aplicativos no Firewall.
+- **DNS Benchmark**: Teste provedores DNS em paralelo e aplique o mais rápido em 1 clique.
+
+## Verificação de Integridade & Segurança
+
+- **Arquivo:** `GernComp.exe`
+- **SHA-256:** `c1a02cd85ee86c9b46d5667503dc53868a2bdb9368cc85bc1de965a3c7196bea`
+- **Análise VirusTotal:** [Ver relatório completo no VirusTotal](https://www.virustotal.com/gui/file/c1a02cd85ee86c9b46d5667503dc53868a2bdb9368cc85bc1de965a3c7196bea)
+
+Agradecemos pelo seu apoio contínuo ao GernComp. Sua opinião é fundamental para nós. Se você tiver alguma dúvida, sugestão ou feedback, entre em contato conosco. Estamos empenhados em proporcionar a melhor experiência possível aos nossos usuários.
+
+## [Versão 3.2.0](https://github.com/MProgramCorp/GernComp/releases/tag/v3.2.0)
 
 ### Motor Gráfico e Desempenho
 
