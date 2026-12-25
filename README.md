@@ -1,6 +1,6 @@
 # GernComp
 
-GernComp é um software utilitário desenvolvido pela **MProgram Corp.** com o intuito de facilitar a manutenção completa do computador, fornecendo ferramentas de limpeza profunda de disco, otimização de armazenamento (TRIM e Defrag), diagnósticos de rede e atalhos rápidos para ferramentas essenciais do Windows, tudo em uma interface gráfica moderna e responsiva.
+GernComp é um software utilitário desenvolvido pela **MProgram Corp.** com o intuito de facilitar a manutenção completa do computador, fornecendo ferramentas de limpeza profunda de disco, otimização de armazenamento (TRIM e Defrag), desinstalação avançada (Win32 e UWP/MSIX), diagnósticos de rede, ajustes de privacidade e atalhos rápidos para ferramentas essenciais do Windows, tudo em uma interface gráfica moderna e responsiva.
 
 ---
 
@@ -9,7 +9,7 @@ GernComp é um software utilitário desenvolvido pela **MProgram Corp.** com o i
 - **Sistema Operacional**: Windows 10 ou Windows 11 (64-bit recomendados). (Obs: Em outras versões do Windows, o GernComp não foi testado!)
 - **Permissões**: O aplicativo solicita automaticamente privilégios de Administrador (UAC) para executar tarefas de manutenção de baixo nível do sistema.
 
-O GernComp é um executável nativo em C++20 sem dependências externas pesadas, pronto para uso imediato sem necessidade de instalador.
+O GernComp é um executável nativo, pronto para uso imediato sem instalador.
 
 ---
 
@@ -31,7 +31,18 @@ O GernComp é um executável nativo em C++20 sem dependências externas pesadas,
 - **Redefinir Winsock**: Restaura o catálogo do Winsock, solucionando problemas críticos de conexão e protocolos corrompidos.
 - **Limpar Cache DNS**: Esvazia o cache do resolvedor DNS, corrigindo falhas de navegação e redirecionamentos.
 - **Renovar Endereço IP**: Libera e renova concessões DHCP (`ipconfig /release` e `/renew`) em segundo plano para sanar conflitos de IP.
-- **Testar Conectividade (Ping)**: Diagnóstico ICMP em tempo real que calcula a latência mínima, média e máxima (ms) e estabilidade de rota com servidores DNS globais.
+- **Ping, Jitter & Traceroute**: Diagnóstico ICMP nativo com alvos configuráveis, cálculo de perda e jitter, gráfico de latência em tempo real e traceroute visual (TTL 1–30).
+- **Monitor de Conexões & Firewall**: Inspeção em tempo real de conexões TCP/UDP (IPv4 e IPv6) por processo, com ações de 1 clique para encerrar processo ou bloquear/desbloquear no Windows Firewall.
+- **DNS Benchmark**: Testa Cloudflare, Google, Quad9, AdGuard e ISP em paralelo, aplica o mais rápido na interface ativa e permite restaurar DHCP em 1 clique.
+
+### Desinstalação & Debloat
+- **Desinstalador Profundo (Win32)**: Listagem e desinstalação de programas (`HKLM x64`, `HKLM x86` e `HKCU`) com filtro, modo silencioso e varredura de sobras em `%AppData%`, `%LocalAppData%`, `%ProgramData%` e Registro.
+- **Debloat UWP / MSIX (WinRT)**: Gerenciamento e remoção nativa de pacotes UWP/MSIX via C++/WinRT `PackageManager` (sem PowerShell), com lista curada de bloatwares e proteção contra remoção de pacotes críticos do sistema.
+- **Ponto de Restauração Automático**: Criação nativa de Ponto de Restauração antes de desinstalações e remoções UWP.
+
+### Privacidade & Sistema
+- **Privacidade & Serviços**: Ajustes seguros do Windows 10/11 (telemetria, Copilot, Delivery Optimization P2P, ID de publicidade, sugestões Bing, Widgets e serviços opcionais) com snapshots automáticos e **Rollback em 1 clique**.
+- **CompactOS Nativo**: Consulta, ativação e desativação da compressão de sistema do Windows com acompanhamento do espaço livre em `C:\`.
 
 ### Atalhos Administrativos
 - **Abrir CMD**: Abre prompt de comando instantâneo com privilégios de Administrador.
@@ -43,7 +54,7 @@ O GernComp é um executável nativo em C++20 sem dependências externas pesadas,
 
 ## Como usar
 
-1. Faça o download do [GernComp v3.2.0](https://github.com/MProgramCorp/GernComp/releases/tag/v3.2.0) (versão mais recente).
+1. Faça o download do [GernComp v3.3.0](https://github.com/MProgramCorp/GernComp/releases/tag/v3.3.0) (versão mais recente).
 2. Execute o arquivo `GernComp.exe` (as permissões administrativas serão solicitadas automaticamente via UAC).
 3. Selecione a ferramenta desejada no menu lateral ou na visão geral do sistema.
 4. Acompanhe a barra de status e o progresso em tempo real até a conclusão da tarefa.
